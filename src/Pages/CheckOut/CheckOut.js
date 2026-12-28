@@ -21,7 +21,7 @@ const CheckOut = () => {
             phone: event.target.phone.value
         }
 
-        axios.post('https://sleepy-bastion-71074.herokuapp.com/order', order)
+        axios.post('https://book-warehouse-server-side-11.vercel.app/order', order)
         .then(response =>{
             const {data} = response;
             if(data.insertedId){

@@ -4,7 +4,7 @@ const useInventoryDetail = inventoryId =>{
     const [inventory, setInventory] = useState({});
 
     useEffect(() => {
-        const url = `https://sleepy-bastion-71074.herokuapp.com/inventory/${inventoryId}`
+        const url = `https://book-warehouse-server-side-11.vercel.app/inventory/${inventoryId}`
         fetch(url)
             .then(res => res.json())
             .then(data => setInventory(data))

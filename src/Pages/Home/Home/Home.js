@@ -12,7 +12,7 @@ const Home = () => {
     const [inventories, setInventories] = useState([]);
     const [loading , setLoading] = useState(false);
     useEffect(() => {
-        fetch('https://sleepy-bastion-71074.herokuapp.com/inventory')
+        fetch('https://book-warehouse-server-side-11.vercel.app/inventory')
             .then(res => res.json())
             .then(data => setInventories(data));
             setLoading(true);

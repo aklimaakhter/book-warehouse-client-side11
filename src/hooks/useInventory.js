@@ -3,7 +3,7 @@ import { useEffect, useState } from "react"
 const useInventory = () => {
     const [inventories, setInventories] = useState([]);
     useEffect(() => {
-        fetch('https://sleepy-bastion-71074.herokuapp.com/inventory')
+        fetch('https://book-warehouse-server-side-11.vercel.app/inventory')
             .then(res => res.json())
             .then(data => setInventories(data));
     }, []);

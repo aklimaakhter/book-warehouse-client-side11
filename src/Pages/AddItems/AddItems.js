@@ -6,7 +6,7 @@ const AddItems = () => {
 
     const onSubmit = data => {
         console.log(data);
-        const url =`https://sleepy-bastion-71074.herokuapp.com/inventory`
+        const url =`https://book-warehouse-server-side-11.vercel.app/inventory`
         fetch(url,{
             method:'POST',
             headers:{

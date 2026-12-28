@@ -16,7 +16,7 @@ const MyItems = () => {
 
         const getOrders = async () => {
             const email = user.email;
-            const url = `https://sleepy-bastion-71074.herokuapp.com/order?email=${email}`;
+            const url = `https://book-warehouse-server-side-11.vercel.app/order?email=${email}`;
             try {
                 const { data } = await axiosPrivate.get(url);
                 setOrders(data);

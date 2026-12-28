@@ -7,7 +7,7 @@ const ManageItems = () => {
     const handleDelete = id =>{
        const proceed = window.confirm('Are you sure delete?');
        if(proceed){
-           const url =`https://sleepy-bastion-71074.herokuapp.com/inventory/${id}`
+           const url =`https://book-warehouse-server-side-11.vercel.app/inventory/${id}`
            fetch(url,{
                method:'DELETE'
            })
