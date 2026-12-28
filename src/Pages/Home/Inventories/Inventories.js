@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
+import './Inventories.css';
 
 
 import Inventory from '../Inventory/Inventory';
@@ -19,7 +20,7 @@ const Inventories = () => {
             <div id='inventories' className='container '>
                 <div className=' d-block mx-auto mt-5 '>
                     <h2 className='text-primary text-center p-2'> Book Items:{inventories.length}</h2>
-                    <div className='row m-5'>
+                    <div className='book-grid my-4'>
                         {
                             inventories.map(inventory => <Inventory
                                 key={inventory.id}

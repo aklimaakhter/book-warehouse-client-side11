@@ -1,29 +1,28 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
 
-
 const Inventory = ({ inventory }) => {
     const { _id, img, name, description, price, quantity, supplierName } = inventory;
     const navigate = useNavigate();
 
-    const navigateToInventoryDetail = id => {
-        navigate(`/inventory/${id}`);
-    }
     return (
-        <div className='g-4 col-sm-12 col-md-6 col-lg-4'>
-            <div className="card " style={{ width: "18rem", height: "570px"}}>
-                <img style={{ height: '300px' }}  src={img} className="card-img-top" alt="..." />
+        <div>
+            <div className="card h-100">
+                <img src={img} className="card-img-top" alt={name} />
                 <div className="card-body">
-                    <h5 className="card-title">{name}</h5>
-                    <p className="card-text">Price:$ {price}</p>
-                    <p className="card-text">{description}</p>
-                    <p className="card-text">Quantity: {quantity}</p>
-                    <p className="card-text">{supplierName}</p>
-                    <button onClick={() => navigateToInventoryDetail()} className='btn btn-primary'>Delete</button>
+                    <h5 className="card-title fw-bold">{name}</h5>
+                    <p className="fs-5 text-primary fw-semibold">${price}</p>
+                    <p className="text-muted small">{description}</p>
+                    <p>
+                        <span className="badge bg-success">Quantity: {quantity}</span>
+                    </p>
+                    <p className="small mb-3">{supplierName}</p>
+                    <button onClick={() => navigate(`/inventory/${_id}`)} className="btn btn-primary">
+                        Update
+                    </button>
                 </div>
             </div>
         </div>
-
     );
 };
 

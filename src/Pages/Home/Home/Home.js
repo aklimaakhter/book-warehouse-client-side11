@@ -5,6 +5,8 @@ import Footer from '../../Shared/Footer/Footer';
 import Banner from '../Banner/Banner';
 import KidsCollections from '../KidsCollections/KidsCollections';
 import UpdateInventory from '../UpdateInventory/UpdateInventory';
+import Contact from '../../Contact/Contact';
+import './Home.css';
 
 
 
@@ -22,12 +24,11 @@ const Home = () => {
     
     return (
         <>
-            
-                <Banner></Banner>
+             <Banner></Banner>
                 <FeaturedBook></FeaturedBook>
                 <div id='inventories' className='container'>
                     <h2 className='text-primary text-center'> Book Items</h2>
-                    <div className='row mb-5'>
+                    <div className='home-grid mb-5'>
                         {
                             inventories.slice(0, 6).map(inventory => <UpdateInventory
                                 key={inventory._id}
@@ -43,6 +44,7 @@ const Home = () => {
                 </Link>
             </div>
                 <KidsCollections></KidsCollections>
+                <Contact></Contact>
         </>
     );
 };
